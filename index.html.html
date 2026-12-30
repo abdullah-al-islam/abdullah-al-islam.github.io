@@ -1,0 +1,1067 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal academic portfolio of Abdullah Al Islam, a law student, researcher, and academic writer at Daffodil International University, Bangladesh."
+    />
+    <meta name="theme-color" content="#f7f4ee" />
+    <title>Abdullah Al Islam | Law Student & Researcher</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --paper: #f7f4ee;
+        --surface: #fffdf9;
+        --ink: #172331;
+        --muted: #66727d;
+        --line: #e7e1d7;
+        --terracotta: #b96544;
+        --terracotta-dark: #8f4932;
+        --sage: #536f62;
+        --gold: #d5a44e;
+        --shadow: 0 24px 70px rgba(28, 39, 50, 0.09);
+        --serif: "Libre Baskerville", Georgia, serif;
+        --sans: "DM Sans", Arial, sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        background: var(--paper);
+        color: var(--ink);
+        font-family: var(--sans);
+        font-size: 16px;
+        line-height: 1.7;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      a:focus-visible,
+      button:focus-visible {
+        outline: 3px solid rgba(213, 164, 78, 0.65);
+        outline-offset: 4px;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      .sr-only {
+        height: 1px;
+        margin: -1px;
+        overflow: hidden;
+        padding: 0;
+        position: absolute;
+        width: 1px;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+      }
+
+      .container {
+        margin: 0 auto;
+        max-width: 1180px;
+        padding: 0 28px;
+        width: 100%;
+      }
+
+      .eyebrow {
+        align-items: center;
+        color: var(--terracotta-dark);
+        display: inline-flex;
+        font-size: 0.74rem;
+        font-weight: 700;
+        gap: 10px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      .eyebrow::before {
+        background: var(--gold);
+        content: "";
+        display: inline-block;
+        height: 2px;
+        width: 28px;
+      }
+
+      .section-heading {
+        display: grid;
+        gap: 18px;
+        grid-template-columns: minmax(220px, 0.8fr) minmax(300px, 1.2fr);
+        margin-bottom: 54px;
+      }
+
+      .section-heading h2 {
+        font-family: var(--serif);
+        font-size: clamp(2rem, 4vw, 3.25rem);
+        font-weight: 400;
+        letter-spacing: -0.04em;
+        line-height: 1.2;
+      }
+
+      .section-heading p {
+        color: var(--muted);
+        max-width: 530px;
+      }
+
+      .site-header {
+        background: rgba(247, 244, 238, 0.9);
+        border-bottom: 1px solid rgba(231, 225, 215, 0.85);
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        backdrop-filter: blur(18px);
+      }
+
+      .nav {
+        align-items: center;
+        display: flex;
+        height: 82px;
+        justify-content: space-between;
+      }
+
+      .brand {
+        align-items: center;
+        display: inline-flex;
+        font-family: var(--serif);
+        font-size: 1.02rem;
+        gap: 12px;
+        letter-spacing: -0.02em;
+      }
+
+      .brand-mark {
+        align-items: center;
+        background: var(--ink);
+        border-radius: 50%;
+        color: #fffaf1;
+        display: inline-flex;
+        font-family: var(--sans);
+        font-size: 0.72rem;
+        font-weight: 700;
+        height: 35px;
+        justify-content: center;
+        letter-spacing: 0.04em;
+        width: 35px;
+      }
+
+      .nav-links {
+        align-items: center;
+        display: flex;
+        gap: 29px;
+      }
+
+      .nav-links a {
+        color: var(--muted);
+        font-size: 0.88rem;
+        font-weight: 500;
+        transition: color 180ms ease;
+      }
+
+      .nav-links a:hover {
+        color: var(--terracotta-dark);
+      }
+
+      .nav-cta {
+        border: 1px solid var(--ink);
+        color: var(--ink) !important;
+        padding: 9px 15px;
+      }
+
+      .nav-cta:hover {
+        background: var(--ink);
+        color: #fffaf1 !important;
+      }
+
+      .menu-toggle {
+        background: none;
+        border: 0;
+        color: var(--ink);
+        cursor: pointer;
+        display: none;
+        font-size: 1.4rem;
+        line-height: 1;
+      }
+
+      .hero {
+        padding: 92px 0 78px;
+      }
+
+      .hero-grid {
+        align-items: center;
+        display: grid;
+        gap: 76px;
+        grid-template-columns: minmax(0, 1.1fr) minmax(300px, 0.8fr);
+      }
+
+      .hero h1 {
+        font-family: var(--serif);
+        font-size: clamp(2.7rem, 6vw, 5.6rem);
+        font-weight: 400;
+        letter-spacing: -0.065em;
+        line-height: 1.1;
+        margin: 22px 0 25px;
+        max-width: 760px;
+      }
+
+      .hero h1 em {
+        color: var(--terracotta);
+        font-style: normal;
+      }
+
+      .hero-copy {
+        color: var(--muted);
+        font-size: 1.04rem;
+        max-width: 620px;
+      }
+
+      .hero-actions {
+        align-items: center;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 17px;
+        margin-top: 34px;
+      }
+
+      .button {
+        align-items: center;
+        border: 1px solid transparent;
+        display: inline-flex;
+        font-size: 0.88rem;
+        font-weight: 700;
+        justify-content: center;
+        padding: 13px 20px;
+        transition: background 180ms ease, border-color 180ms ease, color 180ms ease,
+          transform 180ms ease;
+      }
+
+      .button:hover {
+        transform: translateY(-2px);
+      }
+
+      .button-primary {
+        background: var(--terracotta);
+        color: #fffaf1;
+      }
+
+      .button-primary:hover {
+        background: var(--terracotta-dark);
+      }
+
+      .button-secondary {
+        border-color: var(--line);
+        color: var(--ink);
+      }
+
+      .button-secondary:hover {
+        border-color: var(--ink);
+      }
+
+      .hero-note {
+        color: var(--muted);
+        font-size: 0.8rem;
+        margin-top: 22px;
+      }
+
+      .profile-card {
+        background: transparent;
+        border: 0;
+        box-shadow: none;
+        min-height: 0;
+        overflow: visible;
+        padding: 0;
+        position: relative;
+      }
+
+      .profile-card::before,
+      .profile-card::after {
+        display: none;
+      }
+
+      .profile-topline {
+        display: none;
+      }
+
+      .profile-avatar {
+        background: #eee9df;
+        border: 6px solid #fff;
+        border-radius: 50%;
+        box-shadow: 0 12px 34px rgba(24, 39, 33, 0.15);
+        display: block;
+        height: 360px;
+        margin: 0 auto 28px;
+        object-fit: cover;
+        object-position: center 18%;
+        width: 360px;
+      }
+
+      .profile-avatar::after {
+        border: 1px solid rgba(255, 255, 255, 0.5);
+        border-radius: 50%;
+        content: "";
+        inset: 12px;
+        position: absolute;
+      }
+
+      .profile-name {
+        font-family: var(--serif);
+        font-size: 1.55rem;
+        text-align: center;
+      }
+
+      .profile-role {
+        color: var(--muted);
+        font-size: 0.84rem;
+        margin-top: 6px;
+        text-align: center;
+      }
+
+      .profile-details {
+        border-top: 1px solid var(--line);
+        display: grid;
+        gap: 14px;
+        grid-template-columns: 1fr 1fr;
+        margin-top: 25px;
+        padding-top: 20px;
+      }
+
+      .profile-details span {
+        color: var(--muted);
+        display: block;
+        font-size: 0.7rem;
+        letter-spacing: 0.08em;
+        margin-bottom: 2px;
+        text-transform: uppercase;
+      }
+
+      .profile-details strong {
+        font-size: 0.83rem;
+        font-weight: 600;
+      }
+
+      .quote-strip {
+        background: var(--ink);
+        color: #f7f2e9;
+        padding: 38px 0;
+      }
+
+      .quote-inner {
+        align-items: center;
+        display: flex;
+        gap: 28px;
+        justify-content: space-between;
+      }
+
+      .quote-mark {
+        color: var(--gold);
+        font-family: var(--serif);
+        font-size: 4.5rem;
+        line-height: 0.7;
+      }
+
+      .quote-inner p {
+        font-family: var(--serif);
+        font-size: clamp(1.1rem, 2.4vw, 1.55rem);
+        line-height: 1.5;
+        max-width: 830px;
+      }
+
+      section {
+        padding: 105px 0;
+      }
+
+      .about-grid {
+        display: grid;
+        gap: 70px;
+        grid-template-columns: minmax(220px, 0.7fr) minmax(0, 1.25fr);
+      }
+
+      .section-label {
+        color: var(--terracotta-dark);
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+      }
+
+      .about-copy {
+        color: var(--muted);
+        font-size: 1.08rem;
+        max-width: 700px;
+      }
+
+      .about-copy p + p {
+        margin-top: 19px;
+      }
+
+      .highlight-line {
+        border-left: 3px solid var(--gold);
+        color: var(--ink);
+        font-family: var(--serif);
+        font-size: 1.12rem;
+        line-height: 1.55;
+        margin-top: 33px;
+        padding: 4px 0 4px 20px;
+      }
+
+      .interest-section {
+        background: #efeae1;
+      }
+
+      .interest-grid {
+        display: grid;
+        gap: 16px;
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .interest-card {
+        background: var(--surface);
+        border: 1px solid rgba(231, 225, 215, 0.9);
+        min-height: 255px;
+        padding: 28px;
+        transition: box-shadow 180ms ease, transform 180ms ease;
+      }
+
+      .interest-card:hover {
+        box-shadow: 0 18px 45px rgba(28, 39, 50, 0.08);
+        transform: translateY(-4px);
+      }
+
+      .interest-number {
+        color: var(--gold);
+        font-family: var(--serif);
+        font-size: 1.35rem;
+      }
+
+      .interest-card h3 {
+        font-family: var(--serif);
+        font-size: 1.35rem;
+        font-weight: 400;
+        line-height: 1.3;
+        margin: 34px 0 12px;
+      }
+
+      .interest-card p {
+        color: var(--muted);
+        font-size: 0.91rem;
+      }
+
+      .journey-grid {
+        display: grid;
+        gap: 60px;
+        grid-template-columns: minmax(260px, 0.75fr) minmax(0, 1.2fr);
+      }
+
+      .journey-intro h2 {
+        font-family: var(--serif);
+        font-size: clamp(2rem, 4vw, 3.2rem);
+        font-weight: 400;
+        letter-spacing: -0.05em;
+        line-height: 1.2;
+        margin-top: 20px;
+      }
+
+      .journey-intro p {
+        color: var(--muted);
+        margin-top: 18px;
+        max-width: 360px;
+      }
+
+      .timeline {
+        border-left: 1px solid var(--line);
+        display: grid;
+        gap: 42px;
+        padding-left: 31px;
+      }
+
+      .timeline-item {
+        position: relative;
+      }
+
+      .timeline-item::before {
+        background: var(--terracotta);
+        border: 5px solid var(--paper);
+        border-radius: 50%;
+        content: "";
+        height: 10px;
+        left: -38px;
+        position: absolute;
+        top: 8px;
+        width: 10px;
+      }
+
+      .timeline-year {
+        color: var(--terracotta-dark);
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      .timeline-item h3 {
+        font-family: var(--serif);
+        font-size: 1.45rem;
+        font-weight: 400;
+        margin: 8px 0 5px;
+      }
+
+      .timeline-item p {
+        color: var(--muted);
+      }
+
+      .writing-section {
+        background: var(--surface);
+      }
+
+      .writing-card {
+        align-items: center;
+        border-bottom: 1px solid var(--line);
+        border-top: 1px solid var(--line);
+        display: grid;
+        gap: 30px;
+        grid-template-columns: 110px minmax(0, 1fr) auto;
+        padding: 28px 0;
+      }
+
+      .writing-card + .writing-card {
+        border-top: 0;
+      }
+
+      .writing-type {
+        color: var(--terracotta-dark);
+        font-size: 0.74rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+
+      .writing-card h3 {
+        font-family: var(--serif);
+        font-size: 1.32rem;
+        font-weight: 400;
+      }
+
+      .writing-card p {
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin-top: 5px;
+      }
+
+      .writing-status {
+        background: #f0ece4;
+        color: var(--muted);
+        font-size: 0.75rem;
+        padding: 7px 11px;
+        white-space: nowrap;
+      }
+
+      .contact-section {
+        padding-bottom: 115px;
+      }
+
+      .contact-card {
+        align-items: end;
+        background: var(--sage);
+        color: #f8f4eb;
+        display: grid;
+        gap: 30px;
+        grid-template-columns: minmax(0, 1.2fr) minmax(230px, 0.8fr);
+        overflow: hidden;
+        padding: 52px;
+        position: relative;
+      }
+
+      .contact-card::after {
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        border-radius: 50%;
+        content: "";
+        height: 370px;
+        position: absolute;
+        right: -120px;
+        top: -150px;
+        width: 370px;
+      }
+
+      .contact-card h2 {
+        font-family: var(--serif);
+        font-size: clamp(2rem, 4vw, 3.5rem);
+        font-weight: 400;
+        letter-spacing: -0.05em;
+        line-height: 1.2;
+        margin-top: 18px;
+        max-width: 610px;
+        position: relative;
+        z-index: 1;
+      }
+
+      .contact-card p {
+        color: rgba(248, 244, 235, 0.75);
+        margin-top: 15px;
+        max-width: 520px;
+        position: relative;
+        z-index: 1;
+      }
+
+      .contact-actions {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        position: relative;
+        z-index: 1;
+      }
+
+      .contact-actions .button-primary {
+        background: #f7f0e5;
+        color: var(--sage);
+        justify-self: start;
+      }
+
+      .contact-actions .button-primary:hover {
+        background: #fffdf9;
+      }
+
+      .contact-actions small {
+        color: rgba(248, 244, 235, 0.68);
+        font-size: 0.78rem;
+      }
+
+      footer {
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.79rem;
+        padding: 25px 0;
+      }
+
+      .footer-inner {
+        align-items: center;
+        display: flex;
+        gap: 15px;
+        justify-content: space-between;
+      }
+
+      .footer-link {
+        color: var(--ink);
+        font-weight: 600;
+      }
+
+      @media (max-width: 820px) {
+        .container {
+          padding: 0 20px;
+        }
+
+        .nav {
+          height: 72px;
+        }
+
+        .menu-toggle {
+          display: block;
+        }
+
+        .nav-links {
+          background: var(--surface);
+          border-bottom: 1px solid var(--line);
+          box-shadow: 0 12px 25px rgba(28, 39, 50, 0.06);
+          display: none;
+          flex-direction: column;
+          gap: 0;
+          left: 0;
+          padding: 12px 20px 20px;
+          position: absolute;
+          right: 0;
+          top: 71px;
+        }
+
+        .nav-links.is-open {
+          display: flex;
+        }
+
+        .nav-links a {
+          border-bottom: 1px solid var(--line);
+          padding: 12px 0;
+          width: 100%;
+        }
+
+        .nav-links a:last-child {
+          border-bottom: 0;
+        }
+
+        .nav-cta {
+          border: 0;
+          padding: 12px 0;
+        }
+
+        .hero {
+          padding: 65px 0 58px;
+        }
+
+        .hero-grid,
+        .about-grid,
+        .journey-grid,
+        .contact-card {
+          gap: 42px;
+          grid-template-columns: 1fr;
+        }
+
+        .hero h1 {
+          font-size: clamp(2.7rem, 12vw, 4.3rem);
+        }
+
+        .profile-card {
+          max-width: 480px;
+        }
+
+        .section-heading {
+          grid-template-columns: 1fr;
+          margin-bottom: 36px;
+        }
+
+        section {
+          padding: 75px 0;
+        }
+
+        .interest-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .interest-card {
+          min-height: auto;
+        }
+
+        .contact-card {
+          padding: 35px 28px;
+        }
+
+        .contact-actions .button-primary {
+          justify-self: stretch;
+        }
+      }
+
+      @media (max-width: 560px) {
+        .hero-actions {
+          align-items: stretch;
+          flex-direction: column;
+        }
+
+        .hero-actions .button {
+          width: 100%;
+        }
+
+        .quote-inner {
+          align-items: flex-start;
+        }
+
+        .quote-mark {
+          font-size: 3rem;
+        }
+
+        .writing-card {
+          align-items: start;
+          gap: 12px;
+          grid-template-columns: 1fr auto;
+        }
+
+        .writing-card > div:nth-child(2) {
+          grid-column: 1 / -1;
+          grid-row: 2;
+        }
+
+        .writing-status {
+          justify-self: end;
+        }
+
+        .footer-inner {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  <link rel="stylesheet"  href="https://webtoolsbd.com/api/custom.css"></head>
+
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <nav class="nav" aria-label="Primary navigation">
+          <a class="brand" href="#top" aria-label="Abdullah Al Islam home">
+            <span class="brand-mark" aria-hidden="true">AAI</span>
+            <span>Abdullah Al Islam</span>
+          </a>
+
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+            <span aria-hidden="true">☰</span>
+            <span class="sr-only">Open navigation</span>
+          </button>
+
+          <div class="nav-links" id="nav-links">
+            <a href="#about">About</a>
+            <a href="#interests">Research</a>
+            <a href="#education">Education</a>
+            <a href="#writing">Writing</a>
+            <a class="nav-cta" href="#contact">Contact</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <span class="eyebrow">Law student · Researcher · Academic writer</span>
+            <h1>Exploring law, society and the questions that <em>matter.</em></h1>
+            <p class="hero-copy">
+              I am Abdullah Al Islam, a law student and emerging researcher at Daffodil
+              International University, Bangladesh. This is my academic space for careful
+              reading, thoughtful analysis and work in progress.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#about">Explore my work</a>
+              <a
+                class="button button-secondary"
+                href="https://github.com/abdullah-al-islam"
+                target="_blank"
+                rel="noreferrer"
+              >
+                GitHub profile
+              </a>
+            </div>
+            <p class="hero-note">A first version of the portfolio—publications will be added as the research journey grows.</p>
+          </div>
+
+          <aside class="profile-card" aria-label="Profile summary">
+            <div class="profile-topline">
+              <span>Academic profile</span>
+              <span>01 / 01</span>
+            </div>
+            <img class="profile-avatar" src="abdullah-profile-new.webp" alt="Portrait of Abdullah Al Islam" loading="eager">
+            <div class="profile-name">Abdullah Al Islam</div>
+            <div class="profile-role">Law student · Researcher · Academic writer</div>
+            <div class="profile-details">
+              <div>
+                <span>Institution</span>
+                <strong>Daffodil International University</strong>
+              </div>
+              <div>
+                <span>Location</span>
+                <strong>Bangladesh</strong>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <div class="quote-strip">
+        <div class="container quote-inner">
+          <div class="quote-mark" aria-hidden="true">“</div>
+          <p>Good research begins with a serious question—and grows through careful reading, honest analysis and clear writing.</p>
+        </div>
+      </div>
+
+      <section id="about">
+        <div class="container about-grid">
+          <div>
+            <span class="section-label">01 / About</span>
+          </div>
+          <div class="about-copy">
+            <p>
+              I am building this website as a home for my academic journey. It will gradually
+              bring together my interests, research ideas, writing and future publications in
+              one clear, accessible place.
+            </p>
+            <p>
+              At this stage, the site is intentionally simple. It focuses on who I am, the kind
+              of questions I want to explore and the direction in which I am developing as a
+              researcher and writer.
+            </p>
+            <p class="highlight-line">
+              My aim is to approach legal and social questions with curiosity, discipline and a
+              commitment to communicating ideas clearly.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="interest-section" id="interests">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Research directions</h2>
+            <p>
+              These are the broad directions that will shape this portfolio. They can be refined
+              later as your research topics, projects and publications develop.
+            </p>
+          </div>
+
+          <div class="interest-grid">
+            <article class="interest-card">
+              <div class="interest-number">01</div>
+              <h3>Law &amp; society</h3>
+              <p>Understanding how legal ideas, institutions and social realities influence one another.</p>
+            </article>
+            <article class="interest-card">
+              <div class="interest-number">02</div>
+              <h3>Public-interest questions</h3>
+              <p>Exploring questions that connect law, rights, responsibility and the public good.</p>
+            </article>
+            <article class="interest-card">
+              <div class="interest-number">03</div>
+              <h3>Research &amp; writing</h3>
+              <p>Developing the habits of close reading, structured argument and accessible academic writing.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="education">
+        <div class="container journey-grid">
+          <div class="journey-intro">
+            <span class="eyebrow">Academic journey</span>
+            <h2>Learning first. Building steadily.</h2>
+            <p>This timeline will grow with your degrees, research projects, training and academic milestones.</p>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="timeline-year">Current</div>
+              <h3>Law student</h3>
+              <p>Daffodil International University · Bangladesh</p>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-year">Developing</div>
+              <h3>Research profile</h3>
+              <p>Building a foundation in academic reading, legal research and structured writing.</p>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-year">Next chapter</div>
+              <h3>Future publications</h3>
+              <p>Working papers, essays and publications will be added here as they become ready to share.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="writing-section" id="writing">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Writing &amp; publications</h2>
+            <p>
+              There are no published papers to list yet. This section is prepared for future
+              articles, working papers, essays, conference presentations and research notes.
+            </p>
+          </div>
+
+          <div class="writing-list">
+            <article class="writing-card">
+              <div class="writing-type">Publications</div>
+              <div>
+                <h3>Future publications will appear here</h3>
+                <p>A clear record of published research, with links to the journal or repository.</p>
+              </div>
+              <span class="writing-status">Coming soon</span>
+            </article>
+            <article class="writing-card">
+              <div class="writing-type">Working papers</div>
+              <div>
+                <h3>Research ideas and drafts</h3>
+                <p>A place to share selected work in progress when it is ready for public viewing.</p>
+              </div>
+              <span class="writing-status">Coming soon</span>
+            </article>
+            <article class="writing-card">
+              <div class="writing-type">Academic notes</div>
+              <div>
+                <h3>Short reflections and learning notes</h3>
+                <p>Concise explanations, reading notes and reflections from the research journey.</p>
+              </div>
+              <span class="writing-status">Coming soon</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="container">
+          <div class="contact-card">
+            <div>
+              <span class="eyebrow" style="color: #f0c978">Let’s connect</span>
+              <h2>Interested in an academic conversation?</h2>
+              <p>
+                I welcome academic discussions, research-related conversations, and professional
+                connections. You can reach me by email, phone, WhatsApp, Facebook, or GitHub.
+              </p>
+              <p style="margin-top: 14px"><strong>Email:</strong>
+                <a href="mailto:abdullahalislamdiu@gmail.com">abdullahalislamdiu@gmail.com</a>
+              </p>
+              <p><strong>Phone:</strong>
+                <a href="tel:+8801717210148">+880 1717-210148</a>
+              </p>
+            </div>
+            <div class="contact-actions">
+              <a class="button button-primary" href="mailto:abdullahalislamdiu@gmail.com">Email me</a>
+              <a class="button button-secondary" href="tel:+8801717210148">Call me</a>
+              <a class="button button-secondary" href="https://wa.me/8801717210148" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <a class="button button-secondary" href="https://www.facebook.com/hm.abdullah.al.islam" target="_blank" rel="noopener noreferrer">Facebook</a>
+              <a class="button button-secondary" href="https://github.com/abdullah-al-islam" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <small>Connect with me through any of the channels above.</small>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <span>© <span id="year"></span> Abdullah Al Islam</span>
+        <a class="footer-link" href="#top">Back to top</a>
+      </div>
+    </footer>
+
+    <script>
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navLinks = document.querySelector(".nav-links");
+
+      menuToggle.addEventListener("click", () => {
+        const isOpen = navLinks.classList.toggle("is-open");
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      navLinks.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navLinks.classList.remove("is-open");
+          menuToggle.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      document.querySelector("#year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
