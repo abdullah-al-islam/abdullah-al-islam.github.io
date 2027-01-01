@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" fill="none" stroke="#c2d6e3" stroke-width="1.2">
+<defs>
+<pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5 5 0" stroke-width=".7"/></pattern>
+<pattern id="dentil" width="16" height="14" patternUnits="userSpaceOnUse"><path d="M1 0v11h8V0M4 0v11"/></pattern>
+<g id="column">
+<path d="M0 0h94v7H0zM4 8h86l-9 13H13zM10 22h74v6H10zm5 7h64v9H15zm-3 10h70v4H12zm6 5-7 315h72L76 44" />
+<path fill="url(#hatch)" d="M56 44h20l7 315H61zM5 8h82l-7 12H13z"/>
+<path d="M14 350 21 53q1-10 4 0l-5 297M24 350l5-297q3-11 6 0l-3 297M36 350l3-297q4-11 7 0v297M50 350V53q3-11 7 0l3 297M64 350 61 53q3-11 6 0l5 297M75 350 70 53q1-10 3 0l7 297"/>
+</g>
+</defs>
+<g transform="translate(5 48) skewY(-4)">
+<path d="M0 209 565 0l568 209H0zm0 5h1130v6H0zM64 200 565 15l500 185zM108 193 565 25l450 168zM157 185 565 35l410 150z"/>
+<path fill="url(#hatch)" d="M108 193 565 25l450 168zM157 185h818L565 35z" fill-rule="evenodd"/>
+<path d="M23 221h1080v17H23z" fill="url(#dentil)"/>
+<path d="M28 239h1070v7H28zm6 8h1058v30H34zm-6 31h1070v5H28zm6 6h1058v7H34z"/>
+<use href="#column" x="42" y="292"/><use href="#column" x="178" y="292"/><use href="#column" x="314" y="292"/><use href="#column" x="450" y="292"/><use href="#column" x="586" y="292"/><use href="#column" x="722" y="292"/><use href="#column" x="858" y="292"/>
+</g></svg>
